@@ -218,7 +218,7 @@ def rank_games(snap):
     if drift < 0.935 and med_slope < -0.010 and r2hi <= 6:
         return []
     evs = expected_scores(probs)
-    k = max(range(11), key=lambda i: evs[i])
+    k = max(range(1, 11), key=lambda i: evs[i])
     return ranked[:k]
 
 
